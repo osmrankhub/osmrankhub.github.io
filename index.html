@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OSM RankHub — Preview</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("rankhub-theme")==="light"?"light":"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<link rel="stylesheet" href="fonts-b.css"><link rel="stylesheet" href="site-citrus33.css"></head><body>
+<header><nav><a href="#home" class="brand" aria-label="OSM RankHub"><svg class="brand-mark" viewBox="65 20 325 285" aria-hidden="true"><defs><linearGradient id="mark-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f5ec"/><stop offset=".14" stop-color="#626b5c"/><stop offset=".28" stop-color="#ffffff"/><stop offset=".43" stop-color="#33491c"/><stop offset=".51" stop-color="#182306"/><stop offset=".63" stop-color="#b3c768"/><stop offset=".76" stop-color="#f8fae8"/><stop offset=".93" stop-color="#69754d"/><stop offset="1" stop-color="#e1e7c8"/></linearGradient><linearGradient id="mark-edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#31590b"/><stop offset=".36" stop-color="#a4a71e"/><stop offset=".64" stop-color="#1f6521"/><stop offset="1" stop-color="#1f2605"/></linearGradient><linearGradient id="mark-shine"><stop stop-color="#f3f8dc"/><stop offset=".43" stop-color="#d6ce15"/><stop offset="1" stop-color="#94b637"/></linearGradient></defs><g transform="translate(46 14) skewX(-7)"><path d="M62 29H201Q277 29 277 102Q277 156 222 174L302 269H229L155 179H126V269H62Z M126 86V129H192Q215 129 215 107Q215 86 192 86Z" transform="translate(14 14)" fill="url(#mark-edge)" fill-rule="evenodd" stroke="#d6ce15" stroke-width="2"/><path d="M62 29H201Q277 29 277 102Q277 156 222 174L302 269H229L155 179H126V269H62Z M126 86V129H192Q215 129 215 107Q215 86 192 86Z" fill="url(#mark-metal)" fill-rule="evenodd" stroke="#eaf3dc" stroke-opacity=".9" stroke-width="1.5"/><path d="M66 33H199Q272 33 273 98M128 90H192Q209 90 210 107M130 183H153L227 272" fill="none" stroke="url(#mark-shine)" stroke-width="2.5"/><path d="M67 35V264M229 264H294" stroke="#d6ce15" stroke-width="3" opacity=".85"/></g></svg><span>OSM <b>RankHub</b></span></a><div class="links"><a href="#home" data-en="Home" data-ru="Главная">Home</a><a href="#rankings" data-en="Rankings" data-ru="Рейтинг">Rankings</a><a href="#tournaments" data-en="Tournaments" data-ru="Турниры">Tournaments</a><a href="#news" data-en="News" data-ru="Новости">News</a></div><div class="nav-end"><button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path id="theme-icon" d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg><span class="theme-label" id="theme-label">Dark</span></button><div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div></div></nav></header>
+<main><div class="home-feature" data-views="home"><section class="hero"><div class="eyebrow" data-en="Competitive Online Soccer Manager" data-ru="Соревновательный Online Soccer Manager">Competitive Online Soccer Manager</div><h1><span data-en="Tournaments." data-ru="Турниры.">Tournaments.</span><br><span data-en="Rankings. History." data-ru="Рейтинг. История.">Rankings. History.</span></h1><p data-en="Follow the rankings and tournaments, and discover the best managers in Online Soccer Manager’s individual league competitions." data-ru="Следите за рейтингом и турнирами, знакомьтесь с лучшими менеджерами Online Soccer Manager, выступающими в индивидуальных лигах.">Follow the rankings and tournaments, and discover the best managers in Online Soccer Manager’s individual league competitions.</p><div class="actions"><a href="#rankings" data-en="Explore rankings →" data-ru="Смотреть рейтинг →">Explore rankings →</a></div></section><section class="feature-tournament"><div class="eyebrow" data-en="Upcoming tournament" data-ru="Ближайший турнир">Upcoming tournament</div><h2>GLOBAL<br>ELITE CUP</h2><span class="feature-16" aria-hidden="true">16</span><p data-en="Early January" data-ru="Начало января">Early January</p><p data-en="Top 16 ranked managers" data-ru="16 лучших по рейтингу">Top 16 ranked managers</p><a class="button" href="#tournaments" data-en="About the tournament →" data-ru="О турнире →">About the tournament →</a></section></div>
+<div class="stats" data-views="home rankings"><div class="stat"><strong data-en="52 weeks" data-ru="52 недели">52 weeks</strong><small data-en="Ranking period" data-ru="Период рейтинга">Ranking period</small></div><div class="stat"><strong class="competition-codes">IWC · YC · CC · CT · CCW · OCA · SFK</strong><small data-en="Included tournaments · long-format individual leagues only (no battles)" data-ru="Учитываемые турниры · только длинные индивидуальные лиги (без баттлов)">Included tournaments · long-format individual leagues only (no battles)</small></div></div>
+<section id="page-rankings" data-views="home rankings"><div class="section-heading"><div><div class="eyebrow" data-en="Manager leaderboard" data-ru="Рейтинг менеджеров">Manager leaderboard</div><h2>OSM RATING</h2><p id="data-status" aria-live="polite">Sample leaderboard · fictional data for design only</p></div><div class="controls"><input type="search" id="search" aria-label="Search managers" placeholder="Search manager…"><select id="country" aria-label="Filter country"><option value="">All countries</option></select></div></div>
+<div class="table-wrap"><table><thead><tr id="headers"><th data-en="Rank" data-ru="Место">Rank</th><th data-en="Manager" data-ru="Менеджер">Manager</th><th data-en="Country" data-ru="Страна">Country</th><th data-en="Clan" data-ru="Клан">Clan</th><th data-en="Rating points" data-ru="Очки рейтинга">Rating points</th></tr></thead><tbody id="rows"></tbody></table></div><div class="pagination"><span id="shown-count" aria-live="polite"></span><button class="button" type="button" id="show-more" hidden>Show 20 more</button></div></section>
+<section id="page-tournaments" class="more" data-views="tournaments" hidden><div class="eyebrow" data-en="Competitions" data-ru="Соревнования">Competitions</div><h2 data-en="Featured tournaments" data-ru="Турниры">Featured tournaments</h2><div class="cards"><article class="card"><div class="eyebrow" data-en="Annual · top 16" data-ru="Ежегодный · топ-16">Annual · top 16</div><h3>Global Elite Cup</h3><p data-en="Season finale for the highest-ranked managers." data-ru="Итоговый турнир игрового года для лучших менеджеров рейтинга.">Season finale for the highest-ranked managers.</p></article></div></section>
+<section id="page-news" class="more" data-views="news" hidden><div class="eyebrow" data-en="Updates" data-ru="Обновления">Updates</div><h2 data-en="Latest news" data-ru="Последние новости">Latest news</h2><article class="card"><div class="demo" data-en="Preview only" data-ru="Демонстрационный режим">Preview only</div><h3 data-en="Ranking and tournament updates" data-ru="Новости рейтинга и турниров">Ranking and tournament updates</h3><p data-en="Announcements will appear here when the website is launched." data-ru="После запуска сайта здесь появятся объявления.">Announcements will appear here when the website is launched.</p></article></section>
+<footer class="footer"><span data-en="OSM RankHub · Independent community project" data-ru="OSM RankHub · Независимый проект сообщества">OSM RankHub · Independent community project</span><span id="footer-data">Public test · Fictional ranking data</span></footer></main>
+<script src="ranking-data.js"></script>
+<script>
+const missingData=!window.RANKHUB_DATA;
+const dataset=window.RANKHUB_DATA || {version:1,demo:true,columns:[
+ {key:"rank",en:"Rank",ru:"Место",type:"integer"},{key:"manager",en:"Manager",ru:"Менеджер",type:"text"},
+ {key:"country",en:"Country",ru:"Страна",type:"country"},{key:"clan",en:"Clan",ru:"Клан",type:"text"},
+ {key:"points",en:"Rating points",ru:"Очки рейтинга",type:"number"}],rows:[]};
+const players=dataset.rows;
+const rows=document.querySelector("#rows"),q=document.querySelector("#search"),country=document.querySelector("#country");
+let language="en";
+const PAGE_SIZE=20;let visibleLimit=PAGE_SIZE;
+const moreButton=document.querySelector("#show-more"),shownCount=document.querySelector("#shown-count");
+function setLanguage(lang){
+ language=lang==="ru"?"ru":"en";
+ document.documentElement.lang=language;
+ document.title="OSM RankHub";
+ document.querySelectorAll("[data-en][data-ru]").forEach(el=>{el.textContent=el.dataset[language]});
+ document.querySelectorAll("[data-lang]").forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.lang===language)));
+ q.placeholder=language==="ru"?"Поиск менеджера…":"Search manager…";
+ q.setAttribute("aria-label",language==="ru"?"Поиск менеджеров":"Search managers");
+ country.setAttribute("aria-label",language==="ru"?"Фильтр по стране":"Filter country");
+ document.querySelector(".lang-switch").setAttribute("aria-label",language==="ru"?"Язык":"Language");
+ updateThemeControl();
+ try{localStorage.setItem("rankhub-language",language)}catch(e){}
+ if(!dataset.demo){
+
+ document.querySelector("#page-news .demo").textContent=language==="ru"?"Новости":"News";
+ document.querySelector("#page-news .card p").textContent=language==="ru"?"Здесь будут публиковаться новости рейтинга и турниров.":"Ranking and tournament news will appear here.";
+ }
+ refreshHeader(); render();
+}
+function countryName(code){
+ if(!code)return "—";
+ if(!/^[A-Z]{2}$/.test(code))return code;
+ try{return new Intl.DisplayNames([language],{type:"region"}).of(code)||code}catch(e){return code}
+}
+function refreshHeader(){
+ const head=document.querySelector("#headers");head.replaceChildren();
+ dataset.columns.forEach(col=>{const th=document.createElement("th");th.scope="col";th.dataset.key=col.key;th.textContent=col[language]||col.en;head.append(th)});
+ const selected=country.value;country.replaceChildren();
+ const all=document.createElement("option");all.value="";all.textContent=language==="ru"?"Все страны":"All countries";country.append(all);
+ [...new Set(players.map(p=>p.country).filter(Boolean))].sort((a,b)=>countryName(a).localeCompare(countryName(b),language)).forEach(code=>{const opt=document.createElement("option");opt.value=code;opt.textContent=countryName(code);country.append(opt)});
+ country.value=selected;
+ const status=document.querySelector("#data-status"),footer=document.querySelector("#footer-data");
+ if(missingData){status.textContent=language==="ru"?"Рейтинг временно недоступен":"Rankings temporarily unavailable";footer.textContent=status.textContent}
+ else if(dataset.demo){status.textContent=language==="ru"?"Демонстрационная таблица · вымышленные данные":"Sample leaderboard · fictional data for design only";footer.textContent=language==="ru"?"Публичный тест · Вымышленные данные":"Public test · Fictional ranking data"}
+ else{const date=dataset.updated?new Date(dataset.updated+"T12:00:00Z").toLocaleDateString(language==="ru"?"ru-RU":"en-GB",{timeZone:"UTC"}):"";
+ status.textContent=language==="ru"?players.length+" менеджеров · Обновлено "+date:players.length+" managers · Updated "+date;
+ footer.textContent=language==="ru"?"Рейтинг обновлён "+date:"Ranking updated "+date;}
+}
+function render(){
+ rows.replaceChildren();
+ const matches=players.filter(p=>String(p.manager).toLowerCase().includes(q.value.trim().toLowerCase())&&(!country.value||p.country===country.value));
+ const shown=Math.min(visibleLimit,matches.length);
+ matches.slice(0,visibleLimit).forEach(p=>{
+ const tr=document.createElement("tr");
+ dataset.columns.forEach(col=>{
+ const td=document.createElement("td"),val=p[col.key];td.dataset.key=col.key;td.dataset.label=col[language]||col.en;
+ if(col.key==="rank"){td.className="rank r"+p.rank;td.textContent=String(p.rank).padStart(2,"0")}
+ else if(col.key==="manager"){td.className="manager";const name=document.createElement("bdi");name.textContent=p.manager;td.append(name)}
+ else if(col.key==="clan"&&val){const tag=document.createElement("span");tag.className="tag";tag.textContent=val;td.append(tag)}
+ else if(col.type==="country")td.textContent=countryName(val);
+ else if((col.type==="integer"||col.type==="number")&&typeof val==="number"){td.className="score";const digits=col.type==="integer"?0:2;td.textContent=val.toLocaleString(language==="ru"?"ru-RU":"en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits})}
+ else td.textContent=val==null||val===""?"—":String(val);
+ tr.append(td);
+ });
+ rows.append(tr);
+ });
+ if(!rows.children.length){const td=rows.insertRow().insertCell();td.colSpan=dataset.columns.length;td.textContent=missingData?(language==="ru"?"Рейтинг временно недоступен.":"Rankings temporarily unavailable."):(language==="ru"?"Менеджеры не найдены.":"No matching managers.")}
+ shownCount.textContent=language==="ru"?`Показано ${shown} из ${matches.length}`:`Showing ${shown} of ${matches.length}`;
+ moreButton.hidden=shown>=matches.length;
+ const next=Math.min(PAGE_SIZE,matches.length-shown);
+ moreButton.textContent=language==="ru"?`Показать ещё ${next}`:`Show ${next} more`;
+}
+function resetAndRender(){visibleLimit=PAGE_SIZE;render()}
+q.addEventListener("input",resetAndRender);country.addEventListener("change",resetAndRender);
+moreButton.addEventListener("click",()=>{visibleLimit+=PAGE_SIZE;render()});
+document.querySelectorAll("[data-lang]").forEach(btn=>btn.addEventListener("click",()=>setLanguage(btn.dataset.lang)));
+function updateThemeControl(){const dark=document.documentElement.dataset.theme==="dark",label=language==="ru"?(dark?"Светлая":"Тёмная"):(dark?"Light":"Dark"),description=language==="ru"?(dark?"Светлая тема":"Тёмная тема"):(dark?"Light mode":"Dark mode");const button=document.querySelector("#theme-toggle");button.setAttribute("aria-pressed",String(dark));button.setAttribute("aria-label",description);button.title=description;document.querySelector("#theme-label").textContent=label;document.querySelector("#theme-icon").setAttribute("d",dark?"M12 3V1M12 23v-2M3 12H1M23 12h-2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z":"M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z")}
+ document.querySelector("#theme-toggle").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;try{localStorage.setItem("rankhub-theme",next)}catch(e){}updateThemeControl()});
+let saved="en";try{saved=localStorage.getItem("rankhub-language")||"en"}catch(e){}
+setLanguage(saved);
+const routes=new Set(["home","rankings","tournaments","news"]);
+function showPage(){
+ const route=location.hash.slice(1).toLowerCase();
+ const page=routes.has(route)?route:"home";
+ document.querySelectorAll("[data-views]").forEach(el=>{el.hidden=!el.dataset.views.split(" ").includes(page)});
+ document.querySelectorAll(".links a").forEach(el=>{if(el.hash==="#"+page)el.setAttribute("aria-current","page");else el.removeAttribute("aria-current")});
+ window.scrollTo({top:0,left:0,behavior:"instant"});
+}
+window.addEventListener("hashchange",showPage);
+document.querySelectorAll("a[href^=\"#\"]").forEach(el=>el.addEventListener("click",()=>{if(el.hash===location.hash)showPage()}));
+showPage();
+</script></body></html>
