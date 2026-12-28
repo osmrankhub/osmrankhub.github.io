@@ -1,0 +1,4 @@
+# OSM RankHub: automated collection of the ranking dataset is not permitted.
+# Public pages remain available to ordinary search crawlers and visitors.
+User-agent: *
+Disallow: /ranking-data.js
