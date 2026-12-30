@@ -72,7 +72,7 @@ function render(){
  else if(col.key==="manager"){td.className="manager";const name=document.createElement("bdi");name.textContent=p.manager;td.append(name)}
  else if(col.key==="clan"&&val){const tag=document.createElement("span");tag.className="tag";tag.textContent=val;td.append(tag)}
  else if(col.type==="country")td.textContent=countryName(val);
- else if((col.type==="integer"||col.type==="number")&&typeof val==="number"){td.className="score";const digits=col.type==="integer"||col.key==="points"?0:2;td.textContent=val.toLocaleString(language==="ru"?"ru-RU":"en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits})}
+ else if((col.type==="integer"||col.type==="number")&&typeof val==="number"){td.className="score";const digits=col.type==="integer"?0:2;td.textContent=val.toLocaleString(language==="ru"?"ru-RU":"en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits})}
  else td.textContent=val==null||val===""?"—":String(val);
  tr.append(td);
  });
